@@ -1,1 +1,1 @@
-Welcome to the Battle-Robots-Project wiki!
+Welcome to the Battle-Robots wiki!
