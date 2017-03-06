@@ -4,4 +4,5 @@ Welcome to the Battle-Robots wiki
 
 
 [[Классы роботов]]
+
 [[Виды ботов обслуживания]]
